@@ -1,6 +1,6 @@
 ## Logging
 Logging feature uses log4j which is a popular logging framework distributed under the Apache Software License.
-You can configure the level of the root logger, appenders, and layout from config/log4j.xml
+You can configure the level of the root logger, appenders, and layout from [config/log4j.xml](https://github.com/shirishk/Java-Selenium-TestNG-Automation-Framework/blob/master/config/log4j.xml)
 
 The current configuration is giving logs in the following format:
 
